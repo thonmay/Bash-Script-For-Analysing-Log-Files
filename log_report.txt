@@ -1,0 +1,38 @@
+
+=============Scanning /Users/thonmay/Documents/Scripting/Smart-Log-Analyzer/application.log.....====================
+
+[6] ERROR FOUND:
+=======================================================
+
+2025-09-09 10:01:01,222 [[01;31m[KERROR[m[K] test_login.py::TestLogin::test_invalid_login FAILED - Assertion[01;31m[KError[m[K: Expected [01;31m[Kerror[m[K message not found
+2025-09-09 10:02:03,333 [CRITICAL] test_payment_service.py::TestPayment::test_timeout [01;31m[KERROR[m[K - Timeout[01;31m[KError[m[K: Request to payment gateway took too long
+2025-09-09 10:02:06,666 [INFO] Integration tests summary: 45 passed, 1 [01;31m[Kerror[m[K, 1 warning
+2025-09-09 10:03:13,333 [[01;31m[KERROR[m[K] Database[01;31m[KError[m[K: could not connect to database "users_db"
+2025-09-09 10:03:16,666 [[01;31m[KERROR[m[K] Database[01;31m[KError[m[K: connection refused after retries
+2025-09-09 10:03:37,888 [[01;31m[KERROR[m[K] Build status: FAILURE - See previous logs for details
+
+[6] WARNING FOUND:
+=======================================================
+
+2025-09-09 10:00:03,789 [[01;31m[KWARNING[m[K] Git checkout took longer than expected (15s)
+2025-09-09 10:00:09,555 [[01;31m[KWARNING[m[K] Found deprecated API usage in auth_service.py: line 120
+2025-09-09 10:00:10,666 [INFO] Lint checks completed with 1 [01;31m[Kwarning[m[K
+2025-09-09 10:02:05,555 [[01;31m[KWARNING[m[K] test_notification_service.py::TestNotify::test_sms_delivery SLOW - took 5s
+2025-09-09 10:02:06,666 [INFO] Integration tests summary: 45 passed, 1 error, 1 [01;31m[Kwarning[m[K
+2025-09-09 10:03:19,111 [[01;31m[KWARNING[m[K] Rollback took longer than expected (12s)
+
+[1] FATAL FOUND:
+=======================================================
+
+2025-09-09 10:03:12,222 [[01;31m[KFATAL[m[K] Deployment failed - Service Unavailable (HTTP 503) for 'user-service'
+
+[1] CRITICAL FOUND:
+=======================================================
+
+2025-09-09 10:02:03,333 [[01;31m[KCRITICAL[m[K] test_payment_service.py::TestPayment::test_timeout ERROR - TimeoutError: Request to payment gateway took too long
+=======================================================
+
+
+===================================================
+
+Scanning Completed
